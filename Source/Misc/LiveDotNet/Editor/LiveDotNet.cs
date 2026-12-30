@@ -52,7 +52,7 @@ namespace IFix.Editor
             IPAddress ip;
             if (!IPAddress.TryParse(strIp, out ip))
             {
-                throw new FormatException("Invalid ip-adress");
+                throw new FormatException("Invalid ip-address");
             }
 
             IPEndPoint remoteEndPoint = new IPEndPoint(ip, port);

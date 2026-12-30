@@ -17,12 +17,12 @@ namespace IFix
         static void usage()
         {
             Console.WriteLine("Usage:");
-            Console.WriteLine("IFix -inject core_assmbly_path assmbly_path config_path patch_file_output_path"
-                + " injected_assmbly_output_path [search_path1, search_path2 ...]");
-            Console.WriteLine("IFix -inherit_inject core_assmbly_path assmbly_path config_path "
-                + "patch_file_output_path injected_assmbly_output_path inherit_assmbly_path "
+            Console.WriteLine("IFix -inject core_assembly_path assembly_path config_path patch_file_output_path"
+                + " injected_assembly_output_path [search_path1, search_path2 ...]");
+            Console.WriteLine("IFix -inherit_inject core_assembly_path assembly_path config_path "
+                + "patch_file_output_path injected_assembly_output_path inherit_assembly_path "
                 + "[search_path1, search_path2 ...]");
-            Console.WriteLine("IFix -patch core_assmbly_path assmbly_path injected_assmbly_path"
+            Console.WriteLine("IFix -patch core_assembly_path assembly_path injected_assembly_path"
                 + " config_path patch_file_output_path [search_path1, search_path2 ...]");
         }
 
